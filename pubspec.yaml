@@ -1,0 +1,23 @@
+name: jhim_app
+description: تطبيق Jhim لعالم الذكاء الاصطناعي، يعرض واجهة الويب في غلاف أندرويد.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.19.0
+  webview_flutter: ^4.9.0
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
